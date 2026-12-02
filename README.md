@@ -31,3 +31,20 @@ Out of 1,827 valid responses to AIThreat, 68.0% (1,242) do not view AI as a thre
 2. Respondent Distribution by Age Group
 3. Developer Sentiment on AI as a Job Threat
 
+
+## 🚀 How to Run This Project
+
+* **Clone the repository:**
+  `git clone https://github.com/PranaliKunake/skillme-week1.git`
+* **Navigate to the project folder:**
+  `cd skillme-week1`
+* **Install dependencies:**
+  `pip install pandas matplotlib jupyter`
+* **Launch Jupyter Notebook:**
+  Run `jupyter notebook` in your terminal and open the `.ipynb` file in your browser.
+* **Execute the code:**
+  Ensure `so_dev_survey.csv` is in the same directory, then select **Kernel → Restart & Run All** to generate all outputs and visualizations.
+
+  ## 📂 Dataset
+* **Source:** Kaggle — 2025 Stack Overflow Developer Survey (`so_dev_survey.csv`)
+* **Size:** 1,882 rows × 172 columns across 98 countries
